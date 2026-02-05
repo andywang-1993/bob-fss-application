@@ -1,0 +1,10 @@
+# FastAPI 相關
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# 資料庫相關
+sqlalchemy==2.0.23
+
+# CORS 支援（FastAPI 內建，但明確列出版本）
+python-multipart==0.0.6
